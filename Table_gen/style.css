@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+}
+.container{
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.uip{
+    background-color: rgb(107, 216, 174);
+    padding: 24px 6px 6px 6px;
+    border-radius: 15px 15px 0 0;
+}
+.uip input{
+    text-align: center;
+}
+#btn:hover{
+    background-color: rgb(188, 238, 88);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container ul li{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    list-style: none;
+}
